@@ -25,4 +25,4 @@ https://growthonex-intern-handbook-344351004764.asia-southeast1.run.app
 
 ## Developer
 
-Pyara Singh
+Pyara Singh B.Com Student | Finance & Accounting Enthusiast
